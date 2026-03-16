@@ -8,7 +8,7 @@ sf project generate --name "Revenue Scratch" --manifest
 ```json
 {
   "orgName": "Spring 26 Scratch Revenue",
-  "edition": "Developer",
+  "edition": "developer",
   "hasSampleData": "false",
   "features": [
     "AnalyticsAdminPerms",
@@ -42,7 +42,6 @@ sf project generate --name "Revenue Scratch" --manifest
     "PartnerCommunity",
     "PersonAccounts",
     "ProductCatalogManagementPCAddOn",
-    "SalesCloudEinstein",
     "SalesforceConfiguratorEngine",
     "SalesforceIdentityForCommunities",
     "SalesforcePricing",
@@ -172,4 +171,9 @@ sf project generate --name "Revenue Scratch" --manifest
 # Create the scratch org
 ```powershell
 sf org create scratch --definition-file .\config\project-scratch-def.json --alias "Spring 26 Scratch Revenue" --set-default
+```
+
+# Generate password
+```powershell
+sf org generate password
 ```
