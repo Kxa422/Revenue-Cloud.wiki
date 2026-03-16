@@ -13,8 +13,13 @@ The fulfillment user is set.
 ## Got to Fulfillment Workspaces
 Create a new workspace
 
-Group **check** is a manual step
+Group **Check** is a manual step
+
+<img width="611" height="661" alt="image" src="https://github.com/user-attachments/assets/10e33b20-006a-44f3-abcd-2711d810a080" />
 
 Group **Invoicing** is for automated steps
 
+<img width="829" height="496" alt="image" src="https://github.com/user-attachments/assets/d02cfdcd-2907-429f-a8de-e9dc42788eb5" />
+
+End result
 <img width="1285" height="758" alt="image" src="https://github.com/user-attachments/assets/518f8692-deaf-4ab7-9062-dec93abccce1" />
